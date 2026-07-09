@@ -1,4 +1,3 @@
-/* Base Page Styles */
 body {
   margin: 0;
   font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -29,7 +28,6 @@ body {
   font-size: 1.1rem;
 }
 
-/* Profiles Layout Grid */
 .profiles-container {
   display: flex;
   flex-wrap: wrap;
@@ -39,7 +37,6 @@ body {
   max-width: 1200px;
 }
 
-/* FIXED: Profile Card Container with Smooth Zoom/Scale Animation */
 .profile-card {
   background: #1e293b;
   border-radius: 20px;
@@ -48,20 +45,16 @@ body {
   text-align: center;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
   border: 1px solid rgba(255, 255, 255, 0.05);
-  
-  /* Crucial for smooth animation when entering AND leaving hover state */
   transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out, border-color 0.3s ease-in-out;
   cursor: pointer;
 }
 
-/* NEW HOVER EFFECT: Card grows bigger and glows beautifully, stays perfectly centered */
 .profile-card:hover {
-  transform: scale(1.05); /* Becomes 5% bigger */
+  transform: scale(1.05);
   box-shadow: 0 20px 40px rgba(97, 218, 251, 0.15), 0 0 30px rgba(168, 85, 247, 0.15);
   border-color: rgba(97, 218, 251, 0.5);
 }
 
-/* Profile Image Styles */
 .profile-image {
   width: 110px;
   height: 110px;
@@ -72,12 +65,10 @@ body {
   transition: transform 0.3s ease;
 }
 
-/* Slight extra pop for the image on hover */
 .profile-card:hover .profile-image {
   transform: scale(1.05);
 }
 
-/* Typography Rules */
 .profile-name {
   font-size: 1.5rem;
   margin: 10px 0 5px 0;
@@ -97,7 +88,6 @@ body {
   min-height: 70px;
 }
 
-/* Skills List Layout */
 .skills-section {
   text-align: left;
   margin: 20px 0;
@@ -134,7 +124,6 @@ body {
   border-color: rgba(97, 218, 251, 0.3);
 }
 
-/* Contact Button Styles */
 .contact-button {
   width: 100%;
   background: linear-gradient(135deg, #61dafb 0%, #a855f7 100%);
